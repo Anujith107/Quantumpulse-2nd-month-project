@@ -1,0 +1,19 @@
+# Week 1 – QuantumPulse UI/UX Design
+
+## Market Overview Dashboard
+Designed a financial market overview dashboard featuring key performance indicators, benchmark yield charts, regional market breadth and priority signals.
+
+## High-Density Bond Market Grid
+Designed a compact financial data grid displaying 32 bond instruments across four global regions. Incorporated monospaced typography, sparkline charts and colour-coded financial indicators to improve readability.
+
+## Design Decisions
+- Minimal purple-based colour theme.
+- Consistent spacing and visual hierarchy.
+- High-density financial data presentation.
+- Reduced cognitive load and dashboard blindness.
+
+## Tools Used
+Figma, Auto Layout and UI design components.
+
+## Outcome
+Completed the foundational dashboard designs for QuantumPulse.
