@@ -25,7 +25,7 @@ QuantumPulse is a high-frequency financial dashboard designed for institutional 
 - Figma Components and Prototyping
 
 ## Figma Design
-[View QuantumPulse Figma Design](https://www.figma.com/design/gJS6MQ0st5UtJMx903auJL/QuantumPulse?node-id=0-1&t=CR5epBsxUGy4yaSc-1)
+[View QuantumPulse Figma Design](https://www.figma.com/design/ftmQBFWmBkuv0CXXKnmNNg/QuantumPulse?node-id=0-1&t=Rpt1f68h89cEq6gr-1)
 
 ## Project Status
 Mid-Review – UI/UX Design in Progress
