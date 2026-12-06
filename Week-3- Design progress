@@ -1,0 +1,30 @@
+# QuantumPulse – Week 3 Design Progress
+
+## Cognitive Load Triggers
+
+Defined critical alert states to help financial analysts identify abnormal market movements and reduce cognitive overload during high-volatility situations.
+
+## Normal and High-Alert States
+
+Designed normal and high-alert dashboard states with clear visual distinctions. Prioritised critical financial information while reducing the visual prominence of non-critical data.
+
+## Micro-Interactions
+
+Designed transition states for contextual information previews, financial alerts and critical volatility indicators to support smooth and intuitive user interactions.
+
+## Progressive Disclosure
+
+Refined the background dimming and critical data highlighting techniques to direct user attention towards important market anomalies without losing the overall dashboard context.
+
+## UI/UX Improvements
+
+- Improved cognitive load management.
+- Refined critical alert states.
+- Enhanced visual attention and focus.
+- Improved micro-interaction design.
+- Maintained consistent visual hierarchy.
+- Refined progressive disclosure techniques.
+
+## Tools Used
+
+Figma, Auto Layout, Components, Variants and Prototyping.
