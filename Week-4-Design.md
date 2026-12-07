@@ -29,6 +29,9 @@ Refined the overall dashboard design to maintain visual consistency, usability a
 - Improved accessibility and financial data readability.
 - Refined reusable UI components.
 - Enhanced overall dashboard consistency.
+# Dashboard Colour System
+
+Established a minimal navy blue-based colour palette with neutral backgrounds, green and sky blue financial indicators and high-contrast critical alert colours. The colour system supports visual consistency and information prioritisation.
 
 ## Tools Used
 
