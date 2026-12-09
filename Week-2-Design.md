@@ -17,3 +17,7 @@ Designed a progressive disclosure interface that highlights critical market anom
 
 ## Outcome
 Designed advanced financial dashboard states to improve usability and reduce cognitive load.
+
+# Dashboard Colour System
+
+Established a minimal purple-based colour palette with neutral backgrounds, green and red financial indicators and high-contrast critical alert colours. The colour system supports visual consistency and information prioritisation.
