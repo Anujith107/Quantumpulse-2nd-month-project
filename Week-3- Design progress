@@ -25,6 +25,10 @@ Refined the background dimming and critical data highlighting techniques to dire
 - Maintained consistent visual hierarchy.
 - Refined progressive disclosure techniques.
 
+# Hover Information State
+
+Designed contextual information previews displaying bid yield, ask yield and financial spread without navigating away from the bond market grid. This interaction maintains user context and reduces unnecessary navigation.
+
 ## Tools Used
 
 Figma, Auto Layout, Components, Variants and Prototyping.
